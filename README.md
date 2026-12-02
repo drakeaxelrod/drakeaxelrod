@@ -1,9 +1,9 @@
 <a href="https://wakatime.com/@2e691040-ef42-42f0-bba3-2079a6d4ceee"><img align="right" src="https://wakatime.com/badge/user/2e691040-ef42-42f0-bba3-2079a6d4ceee.svg?style=for-the-badge" alt="Total time coded since Feb 23 2022" /></a>
 
-<a href="https://drakeaxelrod.dev"><img src="/assets/svgs/hacker.svg" alt="I break systems so you don't have to" width="100%" /></a>
+<a href="https://drake.sh"><img src="/assets/svgs/hacker.svg" alt="I break systems so you don't have to" width="100%" /></a>
 
 <p align="center">
-  <a href="https://drakeaxelrod.dev"><img src="/assets/svgs/name.svg" alt="Drake Axelrod" /></a>
+  <a href="https://drake.sh"><img src="/assets/svgs/name.svg" alt="Drake Axelrod" /></a>
 </p>
 
 <p align="center">
@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://drakeaxelrod.dev"><img src="https://img.shields.io/badge/Website-drakeaxelrod.dev-de73ff?style=flat-square" alt="Website" /></a>
-  <a href="https://drakeaxelrod.dev/notes"><img src="https://img.shields.io/badge/Notebook-100%2B_articles-4dc4ff?style=flat-square" alt="Notebook" /></a>
+  <a href="https://drake.sh"><img src="https://img.shields.io/badge/Website-drake.sh-de73ff?style=flat-square" alt="Website" /></a>
+  <a href="https://drake.sh/notes"><img src="https://img.shields.io/badge/Notebook-100%2B_articles-4dc4ff?style=flat-square" alt="Notebook" /></a>
   <a href="https://www.linkedin.com/in/drakeaxelrod"><img src="https://img.shields.io/badge/LinkedIn-drakeaxelrod-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/drakeaxelrod"><img src="https://img.shields.io/badge/X-@drakeaxelrod-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://github.com/drakeaxelrod/resume/raw/build/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-a5e075?style=flat-square" alt="Resume" /></a>
@@ -53,19 +53,19 @@ I came to security through software engineering, and it still shapes how I work:
 
 ## The notebook
 
-[**Ramblings of a Professional Hacker**](https://drakeaxelrod.dev/notes) is my working reference for offensive security: methodology, tooling and techniques, written the way I would explain them to a colleague. Everything is anonymised and NDA compliant.
+[**Ramblings of a Professional Hacker**](https://drake.sh/notes) is my working reference for offensive security: methodology, tooling and techniques, written the way I would explain them to a colleague. Everything is anonymised and NDA compliant.
 
 | Area | What is in there |
 | --- | --- |
-| [Active Directory](https://drakeaxelrod.dev/notes/active-directory) | [Kerberoasting](https://drakeaxelrod.dev/notes/active-directory/kerberoasting), [AS-REP roasting](https://drakeaxelrod.dev/notes/active-directory/asrep-roasting), [NTLM relay](https://drakeaxelrod.dev/notes/active-directory/ntlm-relay), [ACL abuse](https://drakeaxelrod.dev/notes/active-directory/acl-abuse), [KrbRelayUp](https://drakeaxelrod.dev/notes/active-directory/krbrelayup), silver tickets, DNSAdmins |
-| [Windows](https://drakeaxelrod.dev/notes/windows) | [SeImpersonate](https://drakeaxelrod.dev/notes/windows/seimpersonate-privilege), [BYOVD](https://drakeaxelrod.dev/notes/windows/byovd), [PrintNightmare](https://drakeaxelrod.dev/notes/windows/printnightmare), service hijacking, DLL injection, privileged groups |
-| [Linux](https://drakeaxelrod.dev/notes/linux) | [sudo misconfigurations](https://drakeaxelrod.dev/notes/linux/sudo-misconfigurations), [capabilities](https://drakeaxelrod.dev/notes/linux/capabilities), [wildcard abuse](https://drakeaxelrod.dev/notes/linux/wildcard-abuse), shared object and Python library hijacking, kernel exploits |
-| [Web](https://drakeaxelrod.dev/notes/web) | [SQL injection](https://drakeaxelrod.dev/notes/web/sql-injection), [business logic flaws](https://drakeaxelrod.dev/notes/web/business-logic-flaws), [insecure deserialization](https://drakeaxelrod.dev/notes/web/insecure-deserialization), [host header poisoning](https://drakeaxelrod.dev/notes/web/host-header-poisoning), API security, auth bypass |
-| [Cloud](https://drakeaxelrod.dev/notes/cloud) | AWS, Azure and Entra ID, and GCP assessment and IAM privilege escalation |
-| [Mobile](https://drakeaxelrod.dev/notes/mobile) | Android and iOS app analysis, [Frida](https://drakeaxelrod.dev/notes/mobile/frida), Objection, [SSL pinning bypass](https://drakeaxelrod.dev/notes/mobile/ssl-pinning-bypass) |
-| [Network](https://drakeaxelrod.dev/notes/network) | SMB, SSH, RDP, DNS, SMTP, FTP, WebDAV and SQL services |
-| [Tools](https://drakeaxelrod.dev/notes/tools) | [BloodHound](https://drakeaxelrod.dev/notes/tools/bloodhound), [Impacket](https://drakeaxelrod.dev/notes/tools/impacket), [NetExec](https://drakeaxelrod.dev/notes/tools/netexec), [Sliver](https://drakeaxelrod.dev/notes/tools/sliver), [Ligolo-ng](https://drakeaxelrod.dev/notes/tools/ligolo-ng), Mimikatz, Hashcat |
-| More | [Containers](https://drakeaxelrod.dev/notes/containers), [defence evasion](https://drakeaxelrod.dev/notes/evasion), [AI security](https://drakeaxelrod.dev/notes/ai), [macOS](https://drakeaxelrod.dev/notes/macos) |
+| [Active Directory](https://drake.sh/notes/active-directory) | [Kerberoasting](https://drake.sh/notes/active-directory/kerberoasting), [AS-REP roasting](https://drake.sh/notes/active-directory/asrep-roasting), [NTLM relay](https://drake.sh/notes/active-directory/ntlm-relay), [ACL abuse](https://drake.sh/notes/active-directory/acl-abuse), [KrbRelayUp](https://drake.sh/notes/active-directory/krbrelayup), silver tickets, DNSAdmins |
+| [Windows](https://drake.sh/notes/windows) | [SeImpersonate](https://drake.sh/notes/windows/seimpersonate-privilege), [BYOVD](https://drake.sh/notes/windows/byovd), [PrintNightmare](https://drake.sh/notes/windows/printnightmare), service hijacking, DLL injection, privileged groups |
+| [Linux](https://drake.sh/notes/linux) | [sudo misconfigurations](https://drake.sh/notes/linux/sudo-misconfigurations), [capabilities](https://drake.sh/notes/linux/capabilities), [wildcard abuse](https://drake.sh/notes/linux/wildcard-abuse), shared object and Python library hijacking, kernel exploits |
+| [Web](https://drake.sh/notes/web) | [SQL injection](https://drake.sh/notes/web/sql-injection), [business logic flaws](https://drake.sh/notes/web/business-logic-flaws), [insecure deserialization](https://drake.sh/notes/web/insecure-deserialization), [host header poisoning](https://drake.sh/notes/web/host-header-poisoning), API security, auth bypass |
+| [Cloud](https://drake.sh/notes/cloud) | AWS, Azure and Entra ID, and GCP assessment and IAM privilege escalation |
+| [Mobile](https://drake.sh/notes/mobile) | Android and iOS app analysis, [Frida](https://drake.sh/notes/mobile/frida), Objection, [SSL pinning bypass](https://drake.sh/notes/mobile/ssl-pinning-bypass) |
+| [Network](https://drake.sh/notes/network) | SMB, SSH, RDP, DNS, SMTP, FTP, WebDAV and SQL services |
+| [Tools](https://drake.sh/notes/tools) | [BloodHound](https://drake.sh/notes/tools/bloodhound), [Impacket](https://drake.sh/notes/tools/impacket), [NetExec](https://drake.sh/notes/tools/netexec), [Sliver](https://drake.sh/notes/tools/sliver), [Ligolo-ng](https://drake.sh/notes/tools/ligolo-ng), Mimikatz, Hashcat |
+| More | [Containers](https://drake.sh/notes/containers), [defence evasion](https://drake.sh/notes/evasion), [AI security](https://drake.sh/notes/ai), [macOS](https://drake.sh/notes/macos) |
 
 ## Tools I've built
 
